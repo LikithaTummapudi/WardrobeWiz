@@ -1,0 +1,13 @@
+{
+  "name": "wardrobewiz-fullstack",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:dev-frontend\" \"npm:dev-backend\"",
+    "dev-frontend": "npm --prefix frontend run dev",
+    "dev-backend": "npm --prefix backend run dev",
+    "install-all": "npm --prefix frontend i && npm --prefix backend i"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
